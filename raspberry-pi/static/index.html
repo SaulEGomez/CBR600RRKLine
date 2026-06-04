@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MotoClaw Telemetry</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="dashboard">
+        <div class="metric main-metric">
+            <span class="label">RPM</span>
+            <span class="value" id="rpm-val">0</span>
+        </div>
+        <div class="metric">
+            <span class="label">SPEED (km/h)</span>
+            <span class="value" id="speed-val">0</span>
+        </div>
+        <div class="bottom-row">
+            <div class="metric small">
+                <span class="label">TEMP (°C)</span>
+                <span class="value" id="ect-val">0</span>
+            </div>
+            <div class="metric small">
+                <span class="label">THROTTLE (%)</span>
+                <span class="value" id="tps-val">0</span>
+            </div>
+        </div>
+    </div>
+    <script src="/static/app.js"></script>
+</body>
+</html>
